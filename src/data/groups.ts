@@ -1,0 +1,61 @@
+import type { GroupDining } from '../types';
+
+export const groups: GroupDining[] = [
+  {
+    id: 'G01', type: '火锅局', time: '19:00', date: '今晚',
+    schoolId: 'a', budget: '50元内', headcount: 4,
+    enableVoting: true, preferRideCoupon: true, preferGroupDeal: false,
+    inviteCode: '482916', creatorName: '小王', status: 'voting',
+    members: ['小王', '阿杰', '小美'],
+    votes: { '小王': ['火锅', '小火锅'], '阿杰': ['火锅'] },
+  },
+  {
+    id: 'G02', type: '烧烤局', time: '20:00', date: '今晚',
+    schoolId: 'c', budget: '40元内', headcount: 5,
+    enableVoting: false, preferRideCoupon: true, preferGroupDeal: false,
+    inviteCode: '731058', creatorName: '阿杰', status: 'waiting',
+    members: ['阿杰', '大力'],
+    votes: {},
+  },
+  {
+    id: 'G03', type: '下午茶', time: '15:00', date: '明天',
+    schoolId: 'b', budget: '30元内', headcount: 3,
+    enableVoting: false, preferRideCoupon: false, preferGroupDeal: true,
+    inviteCode: '195673', creatorName: '小美', status: 'waiting',
+    members: ['小美'],
+    votes: {},
+  },
+  {
+    id: 'G04', type: '小聚餐', time: '18:30', date: '明天',
+    schoolId: 'a', budget: '35元内', headcount: 4,
+    enableVoting: true, preferRideCoupon: false, preferGroupDeal: true,
+    inviteCode: '847362', creatorName: '大力', status: 'voting',
+    members: ['大力', '小王'],
+    votes: { '大力': ['盖饭'] },
+  },
+  {
+    id: 'G05', type: '夜宵局', time: '22:00', date: '今晚',
+    schoolId: 'c', budget: '30元内', headcount: 6,
+    enableVoting: false, preferRideCoupon: true, preferGroupDeal: false,
+    inviteCode: '562490', creatorName: '夜猫子', status: 'decided',
+    members: ['夜猫子', '阿杰', '小林', '大力'],
+    votes: {},
+    votingResult: '烧烤',
+  },
+  {
+    id: 'G06', type: '约饭局', time: '12:00', date: '周六',
+    schoolId: 'b', budget: '60元内', headcount: 2,
+    enableVoting: false, preferRideCoupon: false, preferGroupDeal: false,
+    inviteCode: '308471', creatorName: '小林', status: 'waiting',
+    members: ['小林'],
+    votes: {},
+  },
+  {
+    id: 'G07', type: '社团聚餐', time: '18:00', date: '周五',
+    schoolId: 'c', budget: '55元内', headcount: 10,
+    enableVoting: true, preferRideCoupon: true, preferGroupDeal: true,
+    inviteCode: '629185', creatorName: '会长', status: 'voting',
+    members: ['会长', '夜猫子', '阿杰', '小美', '大力', '小王'],
+    votes: { '会长': ['火锅', '烧烤'], '夜猫子': ['烧烤'], '阿杰': ['火锅'] },
+  },
+];

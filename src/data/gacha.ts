@@ -1,0 +1,88 @@
+import type { GachaCuisine } from '../types';
+
+export const gachaCuisines: GachaCuisine[] = [
+  {
+    id: 'rice',
+    name: '盖饭/拌饭',
+    icon: '🍚',
+    color: '#FFF3E0',
+    relatedCategories: ['米饭快餐'],
+  },
+  {
+    id: 'noodle',
+    name: '牛肉面',
+    icon: '🍜',
+    color: '#FFF8E1',
+    relatedCategories: ['面食'],
+  },
+  {
+    id: 'malatang',
+    name: '麻辣烫',
+    icon: '🌶️',
+    color: '#FBE9E7',
+    relatedCategories: ['麻辣烫/冒菜'],
+  },
+  {
+    id: 'maocai',
+    name: '冒菜/香锅',
+    icon: '🥘',
+    color: '#FBE9E7',
+    relatedCategories: ['麻辣烫/冒菜'],
+  },
+  {
+    id: 'hotpot',
+    name: '火锅',
+    icon: '♨️',
+    color: '#EFEBE9',
+    relatedCategories: ['火锅/烤肉'],
+  },
+  {
+    id: 'bbq-meat',
+    name: '烤肉',
+    icon: '🥩',
+    color: '#EFEBE9',
+    relatedCategories: ['火锅/烤肉'],
+  },
+  {
+    id: 'bbq-skewer',
+    name: '烧烤/炸串',
+    icon: '🍢',
+    color: '#F5F0EB',
+    relatedCategories: ['烧烤/炸串'],
+  },
+  {
+    id: 'drinks',
+    name: '奶茶/咖啡',
+    icon: '🧋',
+    color: '#F3E5D8',
+    relatedCategories: ['饮品/咖啡'],
+  },
+  {
+    id: 'dessert',
+    name: '甜品/糖水',
+    icon: '🍰',
+    color: '#FDE8E8',
+    relatedCategories: ['甜品'],
+  },
+  {
+    id: 'western-casual',
+    name: '西餐简餐',
+    icon: '🍽️',
+    color: '#F5F0E0',
+    relatedCategories: ['西餐/汉堡披萨'],
+  },
+  {
+    id: 'burger-pizza',
+    name: '汉堡披萨',
+    icon: '🍔',
+    color: '#F5F0E0',
+    relatedCategories: ['西餐/汉堡披萨'],
+  },
+  {
+    id: 'korean',
+    name: '韩式拌饭',
+    icon: '🥗',
+    color: '#E8F5E9',
+    relatedCategories: ['米饭快餐'],
+  },
+];
